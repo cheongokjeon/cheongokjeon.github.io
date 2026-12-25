@@ -13,7 +13,7 @@ slug: publications.html
 <section id="papers"><h2>Papers</h2>
 <!-- data:papers -->
 </section>
-<section id="talks"><h2>Selected talks and posters</h2>
+<section id="talks"><h2>Talks and posters</h2>
 <!-- data:talks -->
 </section>
 </div>

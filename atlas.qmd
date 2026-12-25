@@ -1,6 +1,7 @@
 ---
 title: Jirisan, ridge by ridge
 description: Explore the elevation of Jirisan in South Korea and measure the share of the displayed grid above an elevation threshold.
+keywords: Korean fir, elevation, 지리산, 천왕봉, 구상나무, 고도
 slug: atlas.html
 ---
 

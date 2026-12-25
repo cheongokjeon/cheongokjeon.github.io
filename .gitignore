@@ -1,5 +1,6 @@
 /_site/
 /_generated/
+/assets/search-index.js
 /index.xml
 /sitemap.xml
 /.quarto/

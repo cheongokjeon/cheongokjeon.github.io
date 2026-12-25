@@ -1,4 +1,4 @@
-# News and small wins. Newest first.
+# News: papers, talks and small milestones. Newest first.
 #
 # To add one, copy a block to the top and change it:
 #
@@ -6,13 +6,15 @@
 #   kind: Milestone          # any short word: Paper, Talk, Fieldwork, Milestone...
 #   text: Passed my first-year review.
 #   link: https://...        # optional
+#   photo: assets/news/viva.jpg   # optional, shown on the News page
+#   alt: What the photo shows     # describe the photo if you add one
 #
 # The four newest appear on the home page. All of them appear on the News page and in the RSS feed.
 
 - date: 2026-12
   kind: Poster
-  text: Presented our work on mapping East Asian forest types from satellite embeddings at the British Ecological Society annual meeting in Birmingham.
-  link: publications.html#bes
+  text: "Presented two posters at the British Ecological Society annual meeting in Birmingham: Korean fir dieback on Hallasan, and mapping East Asian forests from satellite embeddings."
+  link: publications.html#hallasan
 
 - date: 2026-10
   kind: Talk
@@ -29,6 +31,11 @@
   text: “Not an event but a process”, on subalpine forest decline, is out in Ecological Indicators.
   link: publications.html#decline
 
+- date: 2026
+  kind: Milestone
+  text: Joined MNCN–CSIC in Madrid as a predoctoral researcher.
+  link: about.html
+
 - date: 2025
   kind: Paper
   text: Our virtual species study of missing North Korean records is out in the Geographical Journal of Korea.
@@ -38,6 +45,11 @@
   kind: Talk
   text: Presented work on mismatched environmental variables at the International Biogeography Society.
   link: publications.html#ibs
+
+- date: 2024
+  kind: Talk
+  text: Presented work on how landform and weather shape forest recovery after wildfire.
+  link: publications.html#recovery
 
 - date: 2024
   kind: Paper

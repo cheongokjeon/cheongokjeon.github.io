@@ -1,6 +1,7 @@
 ---
 title: Counting birds
 description: Explore how two populations can produce the same expected count with an interactive binomial model and reproducible R code.
+keywords: abundance, detection probability, binomial, 개체수, 탐지확률, 조류
 slug: counting-birds.html
 ---
 

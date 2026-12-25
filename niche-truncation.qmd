@@ -1,6 +1,7 @@
 ---
 title: The missing north
 description: An interactive simulation of niche truncation. See how a species distribution model fails when North Korea has no records.
+keywords: niche truncation, North Korea, virtual species, SDM, 북한, 생태적 지위 절단, 가상종, 종분포모형
 slug: niche-truncation.html
 ---
 

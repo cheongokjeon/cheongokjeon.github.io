@@ -1,14 +1,14 @@
 ---
-title: News and small wins
-description: Papers, talks and the smaller steps between them, from Cheongok Jeon.
+title: News
+description: Papers, talks and milestones from Cheongok Jeon.
 slug: news.html
 ---
 
 ```{=html}
 <div class="article">
 <div class="intro compact">
-<h1>News and small wins</h1>
-<p>Papers, talks and the smaller steps between them. <a href="index.xml">Follow by RSS</a></p>
+<h1>News</h1>
+<p>Papers, talks and milestones along the way. <a href="index.xml">Follow by RSS</a></p>
 </div>
 <!-- data:news-all -->
 </div>

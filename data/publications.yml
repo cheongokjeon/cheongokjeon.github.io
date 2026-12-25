@@ -61,24 +61,47 @@ papers:
     kci: ART002573616
 
 talks:
+  - id: hallasan
+    year: 2026
+    event: British Ecological Society annual meeting, Birmingham
+    title: "Dying at the optimum: Topography redistributes the impact of compound climatic extremes on a sky-island conifer"
+    authors: "**Cheongok Jeon**, Jong-gap Kim, Hyeon-Ho Myeong & Dajeong Choi"
+    role: Poster, presented by Cheongok Jeon
+    summary: Korean fir died most where its climate is best, and fine-scale topography set where the extremes of 2012 struck.
+    keywords: Hallasan, Jeju, Korean fir, Abies koreana, dieback, 한라산, 제주, 구상나무, 고사
+
   - id: bes
     year: 2026
     event: British Ecological Society annual meeting, Birmingham
     title: Classification of Vegetation Types in East Asian Protected Areas Based on Satellite Embedding and the Feasibility of Model Transfer Between Regions
     authors: Dajeong Choi, **Cheongok Jeon** & Junbeom Bahk
     role: Poster, presented by Cheongok Jeon
+    summary: Labels pooled from many protected areas predict new areas better than the same number of labels from a few.
+
+  - id: recovery
+    year: 2024
+    event: Korea Society of Environmental Restoration Technology
+    title: Effect of landform and weather events on Forest recovery after wildfire
+    authors: "**Cheongok Jeon**, Hyun-ho Myung & Hong-chul Park"
+    role: Presented by Cheongok Jeon
+    summary: Small landforms such as valleys and ridges, and extreme drought with early snowmelt, limit how a forest recovers.
+    keywords: 산불, 산림 회복
 
   - id: ibs
     year: 2024
-    event: International Biogeography Society
+    event: 11th Biennial Conference of the International Biogeography Society
     title: Mismatched environmental variables in SDM causes miss-specified inference
     authors: "**Cheongok Jeon** & Junbeom Bahk"
+    role: Presented by Cheongok Jeon
+    summary: Experiments on how mismatched scales and variable types change a model’s scores and what it seems to say.
 
   - id: eafes
     year: 2023
     event: 10th EAFES International Congress
     title: "Unveiling the impact of population density in SDM: Response curve and variable importance could deliver misleading inference"
     authors: "**Cheongok Jeon** & Daehyun Kim"
+    role: Presented by Cheongok Jeon
+    summary: Current methods struggle to recover a species’ true response when it depends on population density.
     slides: static/slides/C5_EAFES_Jeon_Kim.html
     size: 7.6 MB
 
@@ -88,5 +111,22 @@ talks:
     title: "Feasibility of Interpretable Machine Learning-based Species Distribution Models: A case of Cormorants in South Korean Rivers"
     authors: "**Cheongok Jeon** & Junbeom Bahk"
     role: Presented by Junbeom Bahk
+    summary: The models picked up the landscapes cormorants prefer. We returned to this work at the International Biogeography Society in 2024.
     slides: static/slides/C5_EAFES_Jeon_Bahk.html
     size: 13.8 MB
+
+  - id: rivers
+    year: 2022
+    event: Royal Geographical Society, online session
+    title: Using virtual species simulation for habitat conservation in urban rivers
+    authors: Junbeom Bahk & **Cheongok Jeon**
+    role: Presented by Junbeom Bahk
+    summary: Virtual species can stand in for endangered ones when modelling how a species responds to its habitat.
+
+  - id: structure
+    year: 2022
+    event: 77th annual meeting of the Korean Association of Biological Sciences
+    title: Effects of presence data based spatial structure variable on prediction and interpretation of Species Distribution Model
+    authors: "**Cheongok Jeon** & Daehyun Kim"
+    role: Presented by Cheongok Jeon
+    summary: Accounting for the spatial structure of presence data may not improve a model’s performance or transferability.

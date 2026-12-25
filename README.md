@@ -2,7 +2,7 @@
 
 전청옥 개인 홈페이지. [Quarto](https://quarto.org) 1.11.10으로 만들고, `main`이 바뀌면 GitHub Actions가 자동으로 게시합니다.
 
-## 작은 승리 기록하기
+## 소식 추가하기 (작은 승리도 여기에)
 
 GitHub 웹이나 앱에서 [`data/news.yml`](data/news.yml)을 열고, 맨 위에 아래 블록을 추가한 뒤 `main`에 커밋하면 끝입니다.
 
@@ -13,23 +13,24 @@ GitHub 웹이나 앱에서 [`data/news.yml`](data/news.yml)을 열고, 맨 위�
   link: https://example.org   # 없으면 이 줄은 지웁니다
 ```
 
-최신 4개는 첫 화면에, 전체는 News 페이지와 RSS에 자동으로 나옵니다. 날짜는 `2027` 또는 `2027-01` 형식만 됩니다. 문장에 콜론(`:`)이 들어가면 문장 전체를 큰따옴표로 감쌉니다.
+최신 4개는 첫 화면에, 전체는 News 페이지와 RSS에 자동으로 나옵니다. 사진을 넣으려면 `assets/news/`에 올리고 `photo:`와 `alt:` 줄을 추가합니다(News 페이지에만 표시). 날짜는 `2027` 또는 `2027-01` 형식만 됩니다. 문장에 콜론(`:`)이 들어가면 문장 전체를 큰따옴표로 감쌉니다.
 
 ## 어디를 고치나
 
 | 바꿀 내용 | 파일 |
 |---|---|
-| 소식, 작은 승리 | `data/news.yml` |
+| 소식 | `data/news.yml` |
 | 논문, 발표 | `data/publications.yml` (`selected: true`면 첫 화면에 표시) |
 | 첫 화면 소개와 연구 카드 | `index.qmd` |
 | 연구 설명 | `research.qmd` |
-| 소개, 경력, CV 링크 | `about.qmd` (상단 메뉴의 CV 링크는 `_layout.html`) |
+| 소개, 연구 분야, 경력 | `about.qmd` |
+| 이메일, Scholar, ORCID, GitHub, CV 주소 | `_contact-icons.html`(About)과 `_layout.html`(메뉴, 맨 아래 아이콘) |
 | 노트 목록 | `notes.qmd` |
 | 사라진 북쪽 시뮬레이션 | `niche-truncation.qmd`, `assets/truncation.js` |
 | 색, 글꼴, 간격 | `assets/site.css` |
 | 사진과 자료 출처 | `credits.qmd` |
 
-`_site/`, `_generated/`, `index.xml`, `sitemap.xml`은 자동 생성되므로 직접 고치지 않습니다.
+`_site/`, `_generated/`, `assets/search-index.js`, `index.xml`, `sitemap.xml`은 자동 생성되므로 직접 고치지 않습니다.
 
 ## 내 컴퓨터에서 미리 보기
 

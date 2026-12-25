@@ -9,7 +9,7 @@ slug: credits.html
 
 ## Maps {#maps}
 
-The Jirisan relief and Korean Peninsula maps use [Mapzen Terrain Tiles](https://registry.opendata.aws/terrain-tiles/), accessed 25 December 2026. Jirisan uses [Skadi N35E127](https://s3.amazonaws.com/elevation-tiles-prod/skadi/N35/N35E127.hgt.gz). The peninsula maps combine six tiles at zoom 6 (x 54–55, y 23–25). Shading and elevation colours have been added for display.
+The Jirisan relief and Korean Peninsula maps use [Mapzen Terrain Tiles](https://registry.opendata.aws/terrain-tiles/), accessed 25 December 2026. Jirisan uses [Skadi N35E127](https://s3.amazonaws.com/elevation-tiles-prod/skadi/N35/N35E127.hgt.gz). Hallasan uses Skadi N33E126. The peninsula maps combine six tiles at zoom 6 (x 54–55, y 23–25). Shading and elevation colours have been added for display.
 
 The peninsula maps, including [The missing north](niche-truncation.html), use land outlines from [Natural Earth](https://www.naturalearthdata.com/) (public domain, 1:10m). The outline is simplified and leaves out small islands. The survey points on the research card are random examples, not real records.
 
