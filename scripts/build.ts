@@ -40,7 +40,7 @@ const newsItem = (n: any, showYear: boolean) => {
   const photo = n.photo && !showYear
     ? `<img src="${esc(n.photo)}" alt="${esc(n.alt ?? "")}" loading="lazy">` : "";
   const id = showYear ? "" : ` id="n-${newsId(n)}"`;
-  return `<li${id}><div class="when"><time datetime="${n.date}">${when}</time>${n.logo ? `<img src="${esc(n.logo)}" alt="" loading="lazy">` : ""}</div><div><span class="kind">${esc(n.kind)}</span><p>${text}</p>${photo}</div></li>`;
+  return `<li${id}><div class="when"><time datetime="${n.date}">${when}</time>${n.logo && !showYear ? `<img src="${esc(n.logo)}" alt="" loading="lazy">` : ""}</div><div><span class="kind">${esc(n.kind)}</span><p>${text}</p>${photo}</div></li>`;
 };
 const years = [...new Set(news.map(year))];
 const newsHome = `<ul class="news">\n${news.slice(0, 4).map((n) => newsItem(n, true)).join("\n")}\n</ul>\n`;
@@ -122,13 +122,13 @@ for (const f of [...Deno.readDirSync(".")].map((d) => d.name).filter((d) => d.en
   const meta = parse(head) as any, page = slug + ".html", kind = KINDS[slug] ?? "Note";
   const html = body.replace(/```(\{=html\})?/g, "").replace(/^(#{1,2}) (.+?)(?: \{#([\w-]+)\})?$/gm, (_, h, t, id) => `<h${h.length}${id ? ` id="${id}"` : ""}>${t}</h${h.length}>`);
   let anchor = "";
-  const parts = html.split(/(?=<section\b|<h2\b)/);
+  const parts = html.split(/(?=<section\b|<h2\b|<article\b)/);
   let intro = "";
   for (const part of parts) {
-    const id = part.match(/^<(?:section|h2)\b[^>]*\bid="([\w-]+)"/)?.[1];
+    const id = part.match(/^<(?:section|h2|article)\b[^>]*\bid="([\w-]+)"/)?.[1];
     if (part.startsWith("<section")) anchor = id ?? "";
-    const h2 = part.match(/<h2\b[^>]*>([\s\S]*?)<\/h2>/);
-    const text = plain(h2 ? part.slice(part.indexOf("</h2>") + 5) : part.replace(/<h1[\s\S]*?<\/h1>/, ""));
+    const h2 = part.match(part.startsWith("<article") ? /<h3\b[^>]*>([\s\S]*?)<\/h3>/ : /<h2\b[^>]*>([\s\S]*?)<\/h2>/);
+    const text = plain(h2 ? part.slice(part.indexOf(h2[0]) + h2[0].length) : part.replace(/<h1[\s\S]*?<\/h1>/, ""));
     if (h2) {
       const to = id && !part.startsWith("<section") ? id : anchor;
       index.push({ t: plain(h2[1]), u: page + (to ? "#" + to : ""), k: kind, x: text });

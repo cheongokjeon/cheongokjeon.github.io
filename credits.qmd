@@ -15,7 +15,7 @@ The peninsula maps, including [The missing north](niche-truncation.html), use la
 
 SRTM and GMTED2010 data courtesy of the U.S. Geological Survey. Global ETOPO1 terrain data from the U.S. National Oceanic and Atmospheric Administration. [Full terrain attributions](assets/terrain-credits.txt) · [Data sources](https://github.com/tilezen/joerd/blob/master/docs/data-sources.md)
 
-The Hallasan decline map on the [Research](research.html#forests) page comes from our [2026 poster](static/posters/BES2026_Jeon_Hallasan.pdf), which lists its data sources.
+The Hallasan decline map on the [Research](research.html#hallasan) page comes from our [2026 poster](static/posters/BES2026_Jeon_Hallasan.pdf), which lists its data sources. The map of protected areas comes from our [forest-type poster](static/posters/BES2026_Choi_forest-types.pdf).
 
 ## Photographs
 
