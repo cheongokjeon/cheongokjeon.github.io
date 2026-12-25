@@ -27,6 +27,7 @@
   kind: Paper
   text: Our estimate of the carbon lost in the 2025 Uiseong megafire is out in the Journal of Climate Change Research.
   link: publications.html#fire
+  logo: assets/logos/climate-change-research.webp
 
 - date: 2026-04
   kind: Paper
@@ -50,16 +51,19 @@
   kind: Talk
   text: Presented work on mismatched environmental variables at the International Biogeography Society.
   link: publications.html#ibs
+  logo: assets/logos/ibs.webp
 
 - date: 2024
   kind: Talk
   text: Presented work on how landform and weather shape forest recovery after wildfire.
   link: publications.html#recovery
+  logo: assets/logos/koserrt.webp
 
 - date: 2024
   kind: Paper
   text: Compared forest carbon in Mongolia’s Khan Khentii and Korea’s Seoraksan with colleagues from both countries.
   link: publications.html#carbon
+  logo: assets/logos/national-park-research.webp
 
 - date: 2023
   kind: Talk

@@ -97,7 +97,7 @@ ${links([
 </article>`;
 }).join("\n") + "\n";
 const selected = pubs.papers.filter((p: any) => p.selected).map((p: any) =>
-  `<a class="entry" href="publications.html#${esc(p.id)}"><b>${esc(p.short ?? p.title)}</b><span>${esc(p.journal)}, ${p.year}</span></a>`
+  `<a class="entry" href="publications.html#${esc(p.id)}"><b>${esc(p.short ?? p.title)}</b><span>${esc(p.journal)}, ${p.year}</span>${p.logo ? `<img src="${esc(p.logo)}" alt="" loading="lazy">` : ""}</a>`
 ).join("\n") + "\n";
 
 // Search index: papers, talks, news, and the headed parts of every other page.
