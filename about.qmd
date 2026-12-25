@@ -1,57 +1,43 @@
 ---
-twitter-card:
-  image: images/profile-preview.png
-  creator: "@biogeojeon"
-open-graph: true
-title: "Cheongok Jeon"
-image: images/profile-preview.png
-comment: false
-about:
-  template: trestles
-  links:
-    - icon: twitter
-      text: Twitter
-      href: https://twitter.com/biogeojeon
-    - icon: github
-      text: Github
-      href: https://github.com/lophital
-    - icon: instagram
-      text: Instagram
-      url: https://www.instagram.com/tomyamkungtom/
-    - text: "{{< ai orcid >}} ORCID 0000-0002-9950-6794"
-      url: https://orcid.org/0000-0002-9950-6794
+title: About
+description: Cheongok Jeon, biogeographer and predoctoral researcher at MNCN–CSIC in Madrid. Background, CV and contact.
+slug: about.html
 ---
 
-```{r setup, include=FALSE}
-knitr::opts_chunk$set(echo = FALSE)
-```
-
 ```{=html}
-<script type="text/javascript" src="https://cdnjs.buymeacoffee.com/1.0.0/button.prod.min.js" data-name="bmc-button" data-slug="cheongok" data-color="#5F7FFF" data-emoji=""  data-font="Lato" data-text="Buy me a coffee" data-outline-color="#000000" data-font-color="#ffffff" data-coffee-color="#FFDD00" ></script>
+<section class="bio">
+<img src="assets/jeon.webp" width="550" height="707" alt="Cheongok Jeon">
+<div>
+<h1>Cheongok Jeon <span lang="ko">전청옥</span></h1>
+<p>I am a biogeographer and predoctoral researcher in the Department of Biogeography and Global Change at the <a href="https://www.mncn.csic.es/es/quienes_somos/jeon-cheongok">Museo Nacional de Ciencias Naturales (MNCN–CSIC)</a> in Madrid.</p>
+<p>I study how species abundance varies across space and time. My doctoral research brings together field surveys, remote sensing and statistical modelling, with Miguel B. Araújo, Luis F. Camacho and Babak Naimi.</p>
+<p>Much of what I do is testing models: simulating species whose distribution I know, hiding part of the data, and checking whether the model still tells the truth.</p>
+<div class="actions"><a class="btn" href="https://www.mncn.csic.es/sites/default/files/users/jeon-cheongok/curriculum/cvjeoncheongok2026.pdf">CV (PDF) ↗</a><a class="textlink" href="mailto:cheongok.jeon@mncn.csic.es">cheongok.jeon@mncn.csic.es</a></div>
+</div></section>
+
+<section class="block duo">
+<div><h2>Background</h2>
+<ul class="path">
+<li><b>MNCN–CSIC, Madrid</b><span>Predoctoral researcher</span></li>
+<li><b>Korea National Park Research Institute</b><span>Researcher</span></li>
+<li><b>Institute for Korean Regional Studies, Seoul National University</b><span>Research on species distribution models</span></li>
+<li><b>Seoul National University</b><span>Master’s degree, geography</span></li>
+<li><b>Chonnam National University</b><span>Bachelor’s degree, geography</span></li>
+</ul></div>
+<div><h2>What I work with</h2>
+<ul class="path">
+<li><b>Models</b><span>Species distribution and abundance models, virtual species, interpretable machine learning</span></li>
+<li><b>Data</b><span>Field surveys, satellite imagery and embeddings, geotagged and open biodiversity records</span></li>
+<li><b>Places</b><span>The Korean Peninsula, its national parks, and protected areas across East Asia</span></li>
+</ul></div>
+</section>
+
+<section class="block duo" id="contact">
+<div><h2>Get in touch</h2>
+<p>I’m always glad to talk about bird monitoring, forest change, or predicting abundance where survey data are thin.</p>
+<p><a class="email" href="mailto:cheongok.jeon@mncn.csic.es">cheongok.jeon@mncn.csic.es</a></p></div>
+<div lang="ko"><h2>한국어 소개</h2>
+<p>생물이 어디에 얼마나 많이 사는지를 연구하는 생물지리학자입니다. 스페인 마드리드 국립자연과학박물관(MNCN–CSIC)에서 박사과정 연구를 하고 있습니다. 현장조사와 위성자료로 종 분포와 개체수를 모델링하고, 자료가 부족한 곳에서 모델이 얼마나 믿을 만한지 검증합니다.</p>
+<p>전남대학교와 서울대학교에서 지리학을 공부했고, 국립공원연구원에서 일했습니다.</p></div>
+</section>
 ```
-<br>
-
-## Bio
-
-I'm a computational epidemiologist and data scientist working at the intersection of AI/ML, computational dynamics and public health. I am the author of [Computational Modeling of Infectious Disease](https://computationalinfectiousdisease.com), a richly illustrated compendium on modern computational epidemiology, as well as [a growing body of research](papers).
-
-I attended the University  of Oxford for my undergraduate studies, graduating with a distinction (1st class), and returned there for my graduate studies. I also hold degrees from Cardiff and Robert Gordon University Aberdeen, and have studied at the University of Leiden under an Erasmus programme. Today, I am [board certified in public health](https://cph.nbphe.org/employer_letter/19626), a Fellow of the [Royal Society for Public Health](https://www.rsph.org.uk/) and a member of several other learned societies.
-
-I am currently a Practice Director for Biomedical AI/ML for [HCLTech](https://www.hcltech.com/), where I advise the world's leading life sciences, medical devices and pharma companies on how to leverage AI/ML to improve their products and serve their customers better. I am also a visiting thesis supervisor for students on the data science track of the mathematics programme at the [Budapest University of Technology and Economics](https://www.bme.hu/?language=en).
-
-As part of my service to the profession, I've been a reviewer for [JOSS](https://joss.theoj.org/papers/reviewed_by/@chrisvoncsefalvay), [Frontiers in Immunology](https://loop.frontiersin.org/people/1398311/editorial) and [Frontiers in Medicine](https://loop.frontiersin.org/people/1398311/editorial). Between 2022 and 2023, I served Virginia as a member of the Medical Reserve Corps, and currently serve in both the Rocky Mountain MRC of Denver and Colorado's radiation response MRC. I was also part of the [COVID-19 Healthcare Coalition](https://c19hcc.org/) and the [Covid Tracking Project](https://covidtracking.com/thank-you#chris-von-csefalvay). 
-
-You can find a [list of my publications here](papers). My work on COVID-19 has been [featured in the media](media). I also write on various topics as the fancy strikes -- you can peruse my [notebook](blog) here.
-
-# Education
-
--   Bachelor's degree from Chonnam National University
--   Master's degree from Seoul National University
-
-## Current State
-
-Learning new things all day long.
-
-## Contact
-
-Quick and Loud - tweet `@` me [`@biogeojeon`](https://twitter.com/biogeojeon). Slow but Silent - mail `@` me [mail](mailto:cheongokjeon@gmail.com)

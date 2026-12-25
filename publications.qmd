@@ -1,0 +1,20 @@
+---
+title: Publications and talks
+description: Journal articles, conference posters and slides by Cheongok Jeon and collaborators.
+slug: publications.html
+---
+
+```{=html}
+<div class="article">
+<div class="intro compact">
+<h1>Publications and talks</h1>
+<p class="links"><a href="#papers">Papers</a><a href="#talks">Talks and posters</a><a href="https://scholar.google.com/citations?user=eF832WEAAAAJ">Google Scholar ↗</a></p>
+</div>
+<section id="papers"><h2>Papers</h2>
+<!-- data:papers -->
+</section>
+<section id="talks"><h2>Selected talks and posters</h2>
+<!-- data:talks -->
+</section>
+</div>
+```

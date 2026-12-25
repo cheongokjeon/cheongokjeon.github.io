@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+$if(missing)$<base href="/"><meta name="robots" content="noindex">$endif$
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>$if(slug)$$title$ · Cheongok Jeon$else$Cheongok Jeon 전청옥 · Biogeographer$endif$</title>
+<meta name="description" content="$description$">
+<meta name="author" content="Cheongok Jeon">
+<link rel="canonical" href="https://cheongokjeon.github.io/$slug$">
+<meta property="og:title" content="$if(slug)$$title$ · Cheongok Jeon$else$Cheongok Jeon 전청옥 · Biogeographer$endif$">
+<meta property="og:description" content="$description$">
+<meta property="og:url" content="https://cheongokjeon.github.io/$slug$">
+<meta property="og:image" content="https://cheongokjeon.github.io/assets/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Cheongok Jeon","alternateName":"전청옥","jobTitle":"Predoctoral researcher","url":"https://cheongokjeon.github.io/","image":"https://cheongokjeon.github.io/assets/jeon.webp","affiliation":{"@type":"Organization","name":"Museo Nacional de Ciencias Naturales (MNCN–CSIC)"},"knowsAbout":["Biogeography","Species distribution models","Species abundance models"],"sameAs":["https://orcid.org/0000-0002-9950-6794","https://scholar.google.com/citations?user=eF832WEAAAAJ","https://github.com/cheongokjeon","https://www.mncn.csic.es/es/quienes_somos/jeon-cheongok"]}
+</script>
+<link rel="icon" href="assets/mark.svg">
+<link rel="alternate" type="application/rss+xml" href="index.xml" title="Cheongok Jeon: news">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/site.js" defer></script>
+$for(header-includes)$$header-includes$$endfor$
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar">
+<a class="brand" href="index.html"><img src="assets/mark.svg" width="39" height="39" alt=""><span>Cheongok Jeon<small>Biogeographer</small></span></a>
+<button id="menu" aria-controls="nav" aria-expanded="false" hidden>Menu</button>
+<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="publications.html">Publications</a><a href="news.html">News</a><a href="notes.html">Notes</a><a href="about.html">About</a><a class="contact" href="https://www.mncn.csic.es/sites/default/files/users/jeon-cheongok/curriculum/cvjeoncheongok2026.pdf">CV ↗</a></nav>
+</div></header>
+<main id="main" class="wrap">
+$body$
+</main>
+<footer><div class="wrap"><div><strong>Cheongok Jeon <span lang="ko">전청옥</span></strong><br>Biogeography and Global Change, MNCN–CSIC, Madrid</div>
+<div class="links"><a href="mailto:cheongok.jeon@mncn.csic.es">Email</a><a href="https://scholar.google.com/citations?user=eF832WEAAAAJ">Scholar ↗</a><a href="https://orcid.org/0000-0002-9950-6794">ORCID ↗</a><a href="https://github.com/cheongokjeon">GitHub ↗</a><a href="credits.html">Credits</a></div></div></footer>
+</body></html>

@@ -1,0 +1,44 @@
+---
+title: Research
+description: Cheongok Jeon's research on species abundance, spatial gaps in species distribution models, and forest change in East Asia.
+slug: research.html
+---
+
+```{=html}
+<section class="intro">
+<h1>How far can a survey take us?</h1>
+<p>My work starts with field records and asks how far they can be stretched: from counts to real abundance, across a closed border, or through decades of forest change.</p>
+</section>
+
+<section class="block detail" id="abundance">
+<img src="assets/tit.webp" alt="Varied tit on a branch">
+<div>
+<h2>How many birds are really there?</h2>
+<p class="status">PhD project, in progress</p>
+<p>Ten birds counted on a quiet morning and five on a windy one might belong to the same population. A count depends on how many birds are present and on how likely an observer is to detect each of them.</p>
+<p>I am developing a framework that brings surveys from different places and years into species abundance models. I want to know how the scale of a survey changes what we can predict about a population.</p>
+<p>Abundance can also mislead distribution models. In 2023 we simulated species whose habitat suitability depends on their own density, and most algorithms misjudged which variables mattered. Good predictions don’t guarantee a good explanation.</p>
+<p class="links"><a href="counting-birds.html">Interactive: ten birds counted</a><a href="publications.html#eafes">Population density talk</a></p>
+</div></section>
+
+<section class="block detail" id="transfer">
+<img src="assets/gap.webp" alt="Map of the Korean Peninsula with no survey records in the north">
+<div>
+<h2>Models that stop at a border</h2>
+<p class="status">Published in The Geographical Journal of Korea, 2025</p>
+<p>Many species on the Korean Peninsula cross a border that researchers can’t. We created 100 virtual species with known distributions, withheld the northern records, and measured what the models lost.</p>
+<p>Predictive performance fell by about 5% to over 20% on average, depending on the algorithm and species. The loss was greatest in North Korea and in high mountains, where we most need to know how ranges may shift as the climate warms.</p>
+<p>In a related project, we use AlphaEarth satellite embeddings to test whether a forest classification trained in some East Asian protected areas transfers to others.</p>
+<p class="links"><a href="niche-truncation.html">Interactive: the missing north</a><a href="publications.html#bias">Paper</a><a href="publications.html#bes">Satellite embedding poster</a></p>
+</div></section>
+
+<section class="block detail" id="forests">
+<img src="assets/fir.webp" alt="Cones of Abies koreana">
+<div>
+<h2>Forests that decline slowly, and forests that burn</h2>
+<p class="status">Published in Ecological Indicators and Journal of Climate Change Research, 2026</p>
+<p>Korean fir (<i>Abies koreana</i>) and its neighbours on Korea’s high ridges are dying back. The blame often falls on a single extreme event. We argue that decline is a cumulative process in which repeated climate exposure gradually weakens the forest.</p>
+<p>Fire works on a different clock. For the 2025 Uiseong megafire, we combined satellite maps of burn severity with a carbon model and estimated a loss of 3.85–5.66 million tonnes of stored carbon, 21–30% of what the forest held before.</p>
+<p class="links"><a href="publications.html#decline">Forest decline paper</a><a href="publications.html#fire">Megafire paper</a><a href="atlas.html">Interactive: Jirisan’s ridges</a></p>
+</div></section>
+```

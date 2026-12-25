@@ -1,57 +1,29 @@
 project:
-  type: website
-
-website:
-  title: "Cheongok Jeon 전청옥"
-  description: "All about where they are, why they are, who they are"
-  favicon: themockup.png
-  image: themockup.png
-  repo-url: https://github.com/cheongokjeon/cheongokjeon.github.io
-  open-graph: true
-  twitter-card:
-    image: themockup.png
-    creator: "@biogeojeon"
-    card-style: summary_large_image
-  site-url: https://cheongokjeon.github.io/
-  navbar:
-    search: true
-    right:
-      - text: "Blog"
-        file: index.qmd
-      - text: "Researches"
-        file: static/researches/researches.qmd
-      - text: "Study"
-        file: static/study.qmd
-      - text: "Gallery"
-        file: static/gallery.qmd
-      - text: "About"
-        file: about.qmd
-      - icon: github
-        href: https://github.com/lophital
-      - icon: twitter
-        href: https://twitter.com/biogeojeon
-      - icon: rss
-        href: index.xml
-      - icon: cup-straw
-        href: https://www.buymeacoffee.com/cheongok
+  type: default
+  output-dir: _site
+  pre-render: scripts/build.ts
+  render:
+    - "*.qmd"
+  resources:
+    - assets/
+    - static/
+    - index.xml
+    - sitemap.xml
+    - robots.txt
+    - .nojekyll
+    - posetr.html
+    - poster.html
 format:
   html:
-    twitter-card:
-      creator: "@biogeojeon"
-      image: "https://themockup.blog/themockup.png"
-      card-style: summary_large_image
-    comments:
-      utterances:
-        repo: cheongokjeon/cheongokjeon.github.io
-    toc: true
-    toc-location: "left"
-    code-link: true
-    anchor-sections: true
-    fig-cap-location: margin
-    reference-location: margin
-    mainfont: "Lato"
-    monofont: "Gowun Dodum"
-    footnotes-hover: true
-    fontsize: 1em
-    theme: my-litera.scss
-    css: styles.css
+    theme: none
+    minimal: true
+    template: _layout.html
+    section-divs: false
+    anchor-sections: false
+    html-math-method: plain
+    toc: false
+    link-external-newwindow: false
+    smooth-scroll: false
+filters:
+  - scripts/insert.lua
+lang: en

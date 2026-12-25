@@ -1,0 +1,50 @@
+# News and small wins. Newest first.
+#
+# To add one, copy a block to the top and change it:
+#
+# - date: 2027-01            # YYYY or YYYY-MM
+#   kind: Milestone          # any short word: Paper, Talk, Fieldwork, Milestone...
+#   text: Passed my first-year review.
+#   link: https://...        # optional
+#
+# The four newest appear on the home page. All of them appear on the News page and in the RSS feed.
+
+- date: 2026-12
+  kind: Poster
+  text: Presented our work on mapping East Asian forest types from satellite embeddings at the British Ecological Society annual meeting in Birmingham.
+  link: publications.html#bes
+
+- date: 2026-10
+  kind: Talk
+  text: Shared my PhD plan on abundance modelling at the Araújo Lab retreat in northern Extremadura.
+  link: https://www.maraujolab.eu/2026/10/25/2026-araujo-lab-retreat/
+
+- date: 2026-08
+  kind: Paper
+  text: Our estimate of the carbon lost in the 2025 Uiseong megafire is out in the Journal of Climate Change Research.
+  link: publications.html#fire
+
+- date: 2026-04
+  kind: Paper
+  text: “Not an event but a process”, on subalpine forest decline, is out in Ecological Indicators.
+  link: publications.html#decline
+
+- date: 2025
+  kind: Paper
+  text: Our virtual species study of missing North Korean records is out in the Geographical Journal of Korea.
+  link: publications.html#bias
+
+- date: 2024
+  kind: Talk
+  text: Presented work on mismatched environmental variables at the International Biogeography Society.
+  link: publications.html#ibs
+
+- date: 2024
+  kind: Paper
+  text: Compared forest carbon in Mongolia’s Khan Khentii and Korea’s Seoraksan with colleagues from both countries.
+  link: publications.html#carbon
+
+- date: 2023
+  kind: Talk
+  text: Two talks from our team on species distribution models at the EAFES congress.
+  link: publications.html#eafes

@@ -1,50 +1,46 @@
 ---
-listing:
-  contents: posts
-  feed: true
-  sort-ui: true
-  sort: 
-    - "date desc"
-    - "title desc"
-  type: default
-  image-height: 150px
-  image-placeholder: "themockup.png"
-  fields: [image, title, description, date, reading-time]
-  categories: true
-  date-format: "YYYY-MM-DD"
-  page-size: 9
-toc: false
-toc-location: body
-page-layout: full
-title-block-banner: false
+title: Biogeographer
+description: Cheongok Jeon is a biogeographer at MNCN–CSIC in Madrid who builds and tests models of species distribution and abundance.
+slug: ""
 ---
 
-Want to support my blog? <a href="https://www.buymeacoffee.com/cheongok" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/default-blue.png" alt="Buy Me A Coffee" height="30"></a>
+```{=html}
+<section class="hero">
+<div>
+<div class="person"><img src="assets/jeon.webp" width="60" height="60" alt=""><div><b>Cheongok Jeon <span lang="ko">전청옥</span></b><span>Predoctoral researcher, MNCN–CSIC, Madrid</span></div></div>
+<h1>Where do species live, and how abundant are they?</h1>
+<p>I'm a biogeographer. I build models that answer those questions from field surveys and satellite data, and I test what happens to them where the data run out.</p>
+<div class="actions"><a class="btn" href="research.html">See my research</a><a class="textlink" href="about.html">About me</a></div>
+</div>
+<div class="demo">
+<div data-truncation hidden>
+{{< include _truncation-maps.html >}}
+</div>
+<noscript><img src="assets/truncation.png" width="1018" height="882" alt="Two maps of the Korean Peninsula. A model built only on southern records gets the distribution of a virtual species wrong in the north."></noscript>
+<p class="caption">A simulated species that prefers about 7 °C, mapped by a model that has never seen a record from North Korea. <a href="niche-truncation.html">Try other species</a></p>
+</div>
+</section>
 
+<section class="block">
+<div class="row"><h2>Research</h2><a href="research.html">More about each project</a></div>
+<div class="cards">
+<a href="research.html#abundance"><div class="photo"><img alt="Varied tit perched on a branch" src="assets/tit.webp"></div><h3>How many birds are really there?</h3><p>A count mixes the animals present with the ones we happened to notice. In my PhD I am developing abundance models that bring together surveys from different places and years.</p></a>
+<a href="research.html#transfer"><div class="photo"><img alt="Map of the Korean Peninsula with no survey records in the north" src="assets/gap.webp"></div><h3>Models that stop at a border</h3><p>In a test with 100 virtual species, losing North Korean records cut predictive performance by about 5% to over 20% on average, depending on the algorithm.</p></a>
+<a href="research.html#forests"><div class="photo"><img alt="Two Korean fir cones among green needles" src="assets/fir.webp"></div><h3>Forests that decline slowly</h3><p>Korea’s subalpine forests are losing resilience through repeated climate exposure. Blaming one extreme event misses most of the process.</p></a>
+</div>
+</section>
 
-
-
-```{r write-redirects}
-#| echo: false
-# list names of post folders, 
-# adapted from Dr. Danielle Navarro,
-# a legit Data Witch
-# https://blog.djnavarro.net/porting-to-quarto/#netlify-redirects
-
-posts <- list.dirs(
-  path = here::here("posts"),
-  full.names = FALSE,
-  recursive = FALSE
-)
-
-
-# extract the slugs
-slugs <- stringr::str_remove(posts, "\\d{4}-\\d{2}-\\d{2}-(?!\\d)")
-
-# lines to insert to a netlify _redirect file
-redirects <- paste0("/", slugs, " ", "/posts/", posts)
-
-# write the _redirect file
-writeLines(redirects, here::here("_site", "_redirects"))
+<section class="block duo">
+<div><h2>News and small wins</h2>
+<!-- data:news-home -->
+<a class="textlink" href="news.html">All news</a></div>
+<div><h2>Selected papers</h2>
+<!-- data:selected -->
+<a class="textlink" href="publications.html">All papers and talks</a>
+<h2 class="more">Notes you can play with</h2>
+<a class="entry" href="niche-truncation.html"><b>The missing north</b><span>Build a species, hide half its records, and fit a model</span></a>
+<a class="entry" href="counting-birds.html"><b>Ten birds counted. How many were there?</b><span>Why a count is not an abundance</span></a></div>
+</section>
+<script src="assets/korea-grid.js" defer></script>
+<script src="assets/truncation.js" defer></script>
 ```
-

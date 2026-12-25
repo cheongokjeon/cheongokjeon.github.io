@@ -1,0 +1,39 @@
+---
+title: The missing north
+description: An interactive simulation of niche truncation. See how a species distribution model fails when North Korea has no records.
+slug: niche-truncation.html
+---
+
+```{=html}
+<section class="intro">
+<h1>The missing north</h1>
+<p>Species cross the border between the two Koreas. Biodiversity records mostly don’t. Create a species, survey it, and see what a model learns when half its range is out of reach.</p>
+</section>
+<section class="lab" data-truncation hidden>
+<div class="demo">
+{{< include _truncation-maps.html >}}
+</div>
+<div>
+<label for="best">Temperature the species prefers <output for="best" data-level></output></label>
+<input id="best" data-best type="range" min="-2" max="16" step="1" value="7">
+<div class="keys"><span class="k-truth">Truth</span><span class="k-mean">Average model</span><span class="k-fit">Each of 20 surveys</span></div>
+<svg data-curves viewBox="-14 0 634 320" role="img" aria-label="Chance of finding the species at each temperature: the truth, the average model and twenty separate surveys"></svg>
+<p class="compacttext" data-reading></p>
+<button class="plain" data-again>Run 20 new surveys</button>
+</div>
+</section>
+<noscript><p>Turn on JavaScript to run the simulation. The picture shows one result.</p><img src="assets/truncation.png" width="1018" height="882" alt="Two maps of the Korean Peninsula. A model built only on southern records gets the distribution of a virtual species wrong in the north."></noscript>
+
+<div class="article">
+<h2>What to look for</h2>
+<p>Start with a species that prefers 7 °C and is surveyed only in the south. The average error there is small, so the model looks fine wherever we can check it. In the north, the error is several times larger.</p>
+<p>The curves show why. The south has few places colder than 7 °C. The surveys see the species become more common as it gets cooler, but hardly ever see it become rare again, so the model has to guess what happens in the cold. Ecologists call this <b>niche truncation</b>.</p>
+<p>Now switch to the whole peninsula, and the curves close in on the truth. Then return to the south and choose a species that prefers 12 °C. The gap almost disappears, because the south already covers most of the temperatures it lives in. Missing data hurts some species far more than others.</p>
+<h2>How it works</h2>
+<p>The species is most likely to be present at its preferred temperature, and less likely as conditions move away from it (a Gaussian curve with a standard deviation of 3 °C). Each survey visits 400 random places and records presence or absence. A logistic regression with a squared temperature term is fitted to each survey and projected to the whole peninsula. The error is the average distance between the predicted and true chance of presence, in percentage points.</p>
+<p>This is a teaching example, much simpler than our study. Its temperature is a rough estimate from latitude and elevation, not climate data, and it uses one variable and one algorithm. <a href="publications.html#bias">Our 2025 paper</a> used 100 virtual species, climate data and several algorithms. The numbers here are not results from that paper.</p>
+<p class="links"><a href="publications.html#bias">Read the paper</a><a href="credits.html#maps">Map sources</a></p>
+</div>
+<script src="assets/korea-grid.js" defer></script>
+<script src="assets/truncation.js" defer></script>
+```

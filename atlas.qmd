@@ -1,0 +1,34 @@
+---
+title: Jirisan, ridge by ridge
+description: Explore the elevation of Jirisan in South Korea and measure the share of the displayed grid above an elevation threshold.
+slug: atlas.html
+---
+
+```{=html}
+<script src="assets/heights.js"></script>
+<section class="intro">
+<h1>Jirisan, ridge by ridge</h1>
+<p>How much high ground is there on a mountain? Raise the elevation threshold and watch the ridges separate into islands.</p>
+</section>
+<section class="atlas">
+<div>
+{{< include _map.html >}}
+<div class="caption"><span>35.20–35.50° N &nbsp; · &nbsp; 127.40–127.90° E</span><a href="credits.html#maps">Map credits</a></div>
+<div class="readout" id="sample" aria-live="polite">Tap the map to inspect a grid cell.</div>
+</div>
+<div id="atlas-tools" hidden>
+<h2>Land above a threshold</h2>
+<label for="threshold">Elevation <output for="threshold" id="level"></output></label>
+<input id="threshold" type="range" min="0" max="1850" value="1000" step="50">
+<div class="choices"><button data-height="500">500 m</button><button data-height="1000">1,000 m</button><button data-height="1500">1,500 m</button></div>
+<div class="metric" id="share" aria-live="polite"></div>
+<p class="compacttext">of the displayed grid cells are at or above this elevation. The overlay marks these cells in orange.</p>
+<label class="check"><input type="checkbox" id="mask" checked> Show overlay</label>
+</div>
+<noscript>Enable JavaScript to change the elevation threshold. The map shows shaded elevation across the Jirisan massif.</noscript>
+</section>
+<section class="block duo">
+<div><h2>Why elevation matters</h2><p>High ridges are one place to look for isolated populations of Korean fir. Slope exposure, water availability and past disturbance also help determine where the trees survive.</p><a class="textlink" href="research.html#forests">Read about forest decline</a></div>
+<div><h2>Reading this map</h2><p>The map covers a rectangle around Jirisan, including land outside the national park. Each value is the rounded mean of a 3 × 3 block of resampled elevations. The percentage counts cells in the 480 × 360 grid, with equal weight per cell.</p><p>The threshold is a terrain illustration. Estimating habitat area would require a habitat model and a specified boundary.</p><a class="textlink" href="https://registry.opendata.aws/terrain-tiles/">Mapzen Terrain Tiles ↗</a></div>
+</section>
+```

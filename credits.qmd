@@ -1,0 +1,29 @@
+---
+title: Credits
+description: Sources and licences for photographs, topographic data and typefaces.
+slug: credits.html
+---
+
+::: {.article}
+# Credits
+
+## Maps {#maps}
+
+The Jirisan relief and Korean Peninsula maps use [Mapzen Terrain Tiles](https://registry.opendata.aws/terrain-tiles/), accessed 25 December 2026. Jirisan uses [Skadi N35E127](https://s3.amazonaws.com/elevation-tiles-prod/skadi/N35/N35E127.hgt.gz). The peninsula maps combine six tiles at zoom 6 (x 54–55, y 23–25). Shading and elevation colours have been added for display.
+
+The peninsula maps, including [The missing north](niche-truncation.html), use land outlines from [Natural Earth](https://www.naturalearthdata.com/) (public domain, 1:10m). The outline is simplified and leaves out small islands. The survey points on the research card are random examples, not real records.
+
+SRTM and GMTED2010 data courtesy of the U.S. Geological Survey. Global ETOPO1 terrain data from the U.S. National Oceanic and Atmospheric Administration. [Full terrain attributions](assets/terrain-credits.txt) · [Data sources](https://github.com/tilezen/joerd/blob/master/docs/data-sources.md)
+
+## Photographs
+
+- [Varied tit in Osaka](https://commons.wikimedia.org/wiki/File:Varied_tit_at_Tenn%C5%8Dji_Park_in_Osaka,_January_2016.jpg) by Laitche, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- [Korean fir](https://commons.wikimedia.org/wiki/File:Abies_koreana_%28poprawione%29.jpg) by Lestath, corrections by Lcamtuf, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+- [Cheongok Jeon’s portrait](https://www.mncn.csic.es/es/quienes_somos/jeon-cheongok) from his public MNCN–CSIC profile.
+
+The wildlife and tree photographs illustrate the research themes. The images have been resized or converted to WebP and may be cropped on screen. Each retains the licence linked above.
+
+## Typeface
+
+[DM Sans](https://github.com/google/fonts/tree/main/ofl/dmsans) by the DM Sans Project Authors, [SIL Open Font License 1.1](assets/OFL.txt).
+:::

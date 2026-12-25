@@ -1,0 +1,40 @@
+---
+title: Counting birds
+description: Explore how two populations can produce the same expected count with an interactive binomial model and reproducible R code.
+slug: counting-birds.html
+---
+
+```{=html}
+<section class="intro">
+<h1>Ten birds counted. How many were there?</h1>
+<p>Imagine counting birds in a patch of woodland. If you detect half of 20 birds on average, you expect to count ten. If you detect a quarter of 40 birds, you also expect ten. What changes between these surveys?</p>
+</section>
+<section class="experiment" id="experiment" hidden>
+<div>
+<label for="population">Birds present (N) <output id="nval" for="population"></output></label>
+<input type="range" id="population" min="1" max="60" step="1" value="20">
+<label for="detection">Detection (p) <output id="pval" for="detection"></output></label>
+<input type="range" id="detection" min="0" max="100" step="1" value="50">
+<div class="choices"><button data-n="20" data-p="50">20 × 50%</button><button data-n="40" data-p="25">40 × 25%</button></div>
+</div>
+<div class="chart">
+<div id="summary" aria-live="polite"></div>
+<svg id="counts" viewBox="0 0 540 260" role="img" aria-label="Probabilities of observing different numbers of birds"></svg>
+</div>
+</section>
+<noscript>Enable JavaScript to explore the distribution, or use the R script below.</noscript>
+<div class="article">
+<h2>The same mean, different variation</h2>
+<p>The bars show the probability of each count in one survey. The dashed line marks the mean. With 20 birds and detection of 50%, the variance of the count is 5. With 40 birds and detection of 25%, it rises to 7.5. Both scenarios give ten detections on average, but the second produces a wider spread of counts.</p>
+<h2>What can a survey tell us?</h2>
+<p>For a fixed population <i>N</i>, assume that each bird has the same independent chance <i>p</i> of being recorded once. The count then follows a binomial distribution, with mean <i>Np</i> and variance <i>Np(1 − p)</i>. A single count generally leaves many combinations of abundance and detection plausible.</p>
+<p>Repeated visits can help estimate detection if the population stays closed and the observation model fits the survey. Weather, observer skill and birds moving between sites can all complicate that inference.</p>
+<h2>Reproduce the example in R</h2>
+<pre><code>N &lt;- 20
+p &lt;- 0.5
+k &lt;- 0:N
+barplot(dbinom(k, N, p), names.arg = k,
+        xlab = "Birds counted", ylab = "Probability")</code></pre>
+<p class="links"><a href="assets/detection.R" download="detection.R">Download both examples (.R)</a><a href="research.html#abundance">About my abundance research</a></p>
+</div>
+```
