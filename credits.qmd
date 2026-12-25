@@ -15,6 +15,8 @@ The peninsula maps, including [The missing north](niche-truncation.html), use la
 
 SRTM and GMTED2010 data courtesy of the U.S. Geological Survey. Global ETOPO1 terrain data from the U.S. National Oceanic and Atmospheric Administration. [Full terrain attributions](assets/terrain-credits.txt) · [Data sources](https://github.com/tilezen/joerd/blob/master/docs/data-sources.md)
 
+The Hallasan decline map on the [Research](research.html#forests) page comes from our [2026 poster](static/posters/BES2026_Jeon_Hallasan.pdf), which lists its data sources.
+
 ## Photographs
 
 - [Varied tit in Osaka](https://commons.wikimedia.org/wiki/File:Varied_tit_at_Tenn%C5%8Dji_Park_in_Osaka,_January_2016.jpg) by Laitche, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).

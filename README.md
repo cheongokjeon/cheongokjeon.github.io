@@ -23,6 +23,7 @@ GitHub 웹이나 앱에서 [`data/news.yml`](data/news.yml)을 열고, 맨 위�
 | 논문, 발표 | `data/publications.yml` (`selected: true`면 첫 화면에 표시) |
 | 첫 화면 소개와 연구 카드 | `index.qmd` |
 | 연구 설명 | `research.qmd` |
+| 포스터 PDF | `static/posters/`에 올리고 `data/publications.yml`에 `poster:`와 `image:`(미리보기 그림) 추가 |
 | 소개, 연구 분야, 경력 | `about.qmd` |
 | 이메일, Scholar, ORCID, GitHub, CV 주소 | `_contact-icons.html`(About)과 `_layout.html`(메뉴, 맨 아래 아이콘) |
 | 노트 목록 | `notes.qmd` |

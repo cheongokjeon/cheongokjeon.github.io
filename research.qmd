@@ -29,20 +29,20 @@ slug: research.html
 <p class="status">Published in The Geographical Journal of Korea, 2025</p>
 <p>Many species on the Korean Peninsula cross a border that researchers can’t. We created 100 virtual species with known distributions, withheld the northern records, and measured what the models lost.</p>
 <p>Predictive performance fell by about 5% to over 20% on average, depending on the algorithm and species. The loss was greatest in North Korea and in high mountains, where we most need to know how ranges may shift as the climate warms.</p>
-<p>In a related project, we use AlphaEarth satellite embeddings to test whether a forest classification trained in some East Asian protected areas transfers to others.</p>
-<p class="links"><a href="niche-truncation.html">Interactive: the missing north</a><a href="publications.html#bias">Paper</a><a href="publications.html#bes">Satellite embedding poster</a></p>
+<p>Forest maps have the same problem. Across 87 protected areas in East Asia, we asked whose labels can map a forest that has none. The same 512 labels did better spread over many places than taken from one, and errors rose once the nearest label was more than 900 km away.</p>
+<p class="links"><a href="niche-truncation.html">Interactive: the missing north</a><a href="publications.html#bias">Paper</a><a href="publications.html#bes">Forest-type poster</a></p>
 </div></section>
 
 <section class="block detail" id="forests">
 <div class="shots">
 <img src="assets/fir.webp" alt="Cones of Abies koreana">
-<figure><img src="assets/hallasan.webp" alt="Shaded relief of Hallasan, a volcano ringed by small cones"><figcaption>Hallasan on Jeju Island, where Korean fir grows on the upper slopes</figcaption></figure>
+<figure><img src="assets/hallasan-decline.webp" alt="Relief view of Hallasan. Cells where decline began cluster just below the summit, inside the green area of Korean fir forest."><figcaption>Korean fir on Hallasan (green) and where its canopy began to decline: 2005–11 (orange), 2012 (red), 2013–19 (blue)</figcaption></figure>
 </div>
 <div>
 <h2>Forests that decline slowly, and forests that burn</h2>
 <p class="status">Published in Ecological Indicators and Journal of Climate Change Research, 2026</p>
 <p>Korean fir (<i>Abies koreana</i>) and its neighbours on Korea’s high ridges are dying back. The blame often falls on a single extreme event. We argue that decline is a cumulative process in which repeated climate exposure gradually weakens the forest.</p>
-<p>On Hallasan, Korean fir died most where its climate is best. Fine-scale topography set where the climatic extremes of 2012 struck.</p>
+<p>On Hallasan, Korean fir died most where its climate is best. The core of its climatic niche holds 68% of the forest but 89% of the cells that began declining by 2012, the year of Typhoon Bolaven. High, sunny ground far from valleys went first.</p>
 <p>Fire works on a different clock. For the 2025 Uiseong megafire, we combined satellite maps of burn severity with a carbon model and estimated a loss of 3.85–5.66 million tonnes of stored carbon, 21–30% of what the forest held before.</p>
 <p class="links"><a href="publications.html#decline">Forest decline paper</a><a href="publications.html#hallasan">Hallasan poster</a><a href="publications.html#fire">Megafire paper</a><a href="atlas.html">Interactive: Jirisan’s ridges</a></p>
 </div></section>

@@ -67,16 +67,23 @@ talks:
     title: "Dying at the optimum: Topography redistributes the impact of compound climatic extremes on a sky-island conifer"
     authors: "**Cheongok Jeon**, Jong-gap Kim, Hyeon-Ho Myeong & Dajeong Choi"
     role: Poster, presented by Cheongok Jeon
-    summary: Korean fir died most where its climate is best, and fine-scale topography set where the extremes of 2012 struck.
+    summary: Korean fir died most where its climate is best. The core of its climatic niche holds 68% of the forest but 89% of the cells that began declining by 2012.
+    poster: static/posters/BES2026_Jeon_Hallasan.pdf
+    image: assets/poster-hallasan.webp
+    size: 4.7 MB
     keywords: Hallasan, Jeju, Korean fir, Abies koreana, dieback, 한라산, 제주, 구상나무, 고사
 
   - id: bes
     year: 2026
     event: British Ecological Society annual meeting, Birmingham
-    title: Classification of Vegetation Types in East Asian Protected Areas Based on Satellite Embedding and the Feasibility of Model Transfer Between Regions
+    title: Spatial pooling reveals the generality and limits of forest-type prediction
     authors: Dajeong Choi, **Cheongok Jeon** & Junbeom Bahk
     role: Poster, presented by Cheongok Jeon
-    summary: Labels pooled from many protected areas predict new areas better than the same number of labels from a few.
+    summary: Across 87 protected areas in East Asia, the same 512 labels map a new forest better when they come from many places instead of one.
+    poster: static/posters/BES2026_Choi_forest-types.pdf
+    image: assets/poster-forest-types.webp
+    size: 13 MB
+    keywords: Classification of Vegetation Types in East Asian Protected Areas, Satellite Embedding, model transfer, AlphaEarth, Seoraksan, 설악산, 산림 유형, 위성 임베딩
 
   - id: recovery
     year: 2024

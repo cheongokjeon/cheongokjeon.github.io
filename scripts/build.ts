@@ -79,12 +79,17 @@ ${links([
 }).join("\n") + "\n";
 const talks = pubs.talks.map((t: any) => {
   need(t, ["id", "year", "title", "authors", "event"], "data/publications.yml");
-  return `<article class="paper" id="${esc(t.id)}">
-<h3>${esc(t.title)}</h3>
+  const thumb = t.poster && t.image
+    ? `<a class="thumb" href="${esc(t.poster)}" tabindex="-1" aria-hidden="true"><img src="${esc(t.image)}" alt="" width="640" height="905" loading="lazy"></a>\n` : "";
+  return `<article class="paper${thumb ? " with-thumb" : ""}" id="${esc(t.id)}">
+${thumb}<h3>${esc(t.title)}</h3>
 <p>${people(t.authors)}${t.role ? `. ${esc(t.role)}` : ""}</p>
 <p>${esc(t.event)} (${t.year})</p>
 ${t.summary ? `<p class="finding">${esc(t.summary)}</p>` : ""}
-${links([t.slides && `<a href="${esc(t.slides)}">Slides${t.size ? ` (${esc(t.size)})` : ""}</a>`])}
+${links([
+    t.poster && `<a href="${esc(t.poster)}">Poster PDF${t.size ? ` (${esc(t.size)})` : ""}</a>`,
+    t.slides && `<a href="${esc(t.slides)}">Slides${t.size ? ` (${esc(t.size)})` : ""}</a>`,
+  ])}
 </article>`;
 }).join("\n") + "\n";
 const selected = pubs.papers.filter((p: any) => p.selected).map((p: any) =>
