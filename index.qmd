@@ -6,11 +6,15 @@ slug: ""
 
 ```{=html}
 <section class="hero">
-<div>
-<div class="person"><img src="assets/jeon.webp" width="60" height="60" alt=""><div><b>Cheongok Jeon <span lang="ko">전청옥</span></b><span>Predoctoral researcher, MNCN–CSIC, Madrid</span></div></div>
+<div class="lede">
+<div class="top"><div class="person"><img src="assets/jeon.webp" width="60" height="60" alt=""><div><b>Cheongok Jeon <span lang="ko">전청옥</span></b><span>Predoctoral researcher, Madrid</span></div></div>
+<a class="home-org" href="https://www.mncn.csic.es/es/quienes_somos/jeon-cheongok" aria-label="My page at MNCN–CSIC"><img src="assets/logos/mncn.webp" alt="MNCN"><img src="assets/logos/csic.webp" alt="CSIC"></a></div>
 <h1>Where do species live, and how abundant are they?</h1>
 <p>I'm a biogeographer. I build models that answer those questions from field surveys and satellite data, and I test what happens to them where the data run out.</p>
 <div class="actions"><a class="btn" href="research.html">See my research</a><a class="textlink" href="about.html">About me</a></div>
+<a class="latest" href="publications.html#hallasan"><img src="assets/hallasan-decline.webp" alt=""><div><span class="kind">Poster, December 2026</span><b>Dying at the optimum</b><p>On Hallasan, Korean fir died most where its climate is best.</p></div></a>
+<div class="venues"><h2>Where our work has appeared</h2>
+<div><a href="publications.html#hallasan"><img src="assets/logos/bes.webp" alt="British Ecological Society"></a><a href="publications.html#decline"><img src="assets/logos/ecological-indicators.webp" alt="Ecological Indicators"></a><a href="publications.html#bias"><img src="assets/logos/kaopg.webp" alt="The Geographical Journal of Korea"></a><a href="publications.html#eafes"><img src="assets/logos/eafes-2023.webp" alt="10th EAFES International Congress"></a><a href="publications.html#rivers"><img src="assets/logos/rgs.webp" alt="Royal Geographical Society"></a></div></div>
 </div>
 <div class="demo">
 <div data-truncation hidden>

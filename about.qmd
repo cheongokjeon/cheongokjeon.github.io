@@ -27,9 +27,9 @@ slug: about.html
 <section class="block duo">
 <div><h2>Background</h2>
 <ul class="path dated">
-<li><time>2026–now</time><div><b>MNCN–CSIC, Madrid</b><span>Predoctoral researcher</span></div></li>
+<li><time>2026–now</time><div><b>MNCN–CSIC, Madrid</b><span>Predoctoral researcher</span></div><img src="assets/logos/mncn.webp" alt=""></li>
 <li><time>2024–2026</time><div><b>National Park Research Institute, Korea</b><span>Researcher, Climate Change Research Center</span></div></li>
-<li><time>2021</time><div><b>Seoul National University</b><span>Master’s degree in geography</span></div></li>
+<li><time>2021</time><div><b>Seoul National University</b><span>Master’s degree in geography</span></div><img src="assets/logos/snu.webp" alt=""></li>
 <li><time>2019</time><div><b>Chonnam National University</b><span>Bachelor’s degree in geography</span></div></li>
 </ul></div>
 <div lang="ko" id="korean"><h2>한국어 소개</h2>

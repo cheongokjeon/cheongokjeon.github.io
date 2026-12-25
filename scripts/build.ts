@@ -40,7 +40,7 @@ const newsItem = (n: any, showYear: boolean) => {
   const photo = n.photo && !showYear
     ? `<img src="${esc(n.photo)}" alt="${esc(n.alt ?? "")}" loading="lazy">` : "";
   const id = showYear ? "" : ` id="n-${newsId(n)}"`;
-  return `<li${id}><time datetime="${n.date}">${when}</time><div><span class="kind">${esc(n.kind)}</span><p>${text}</p>${photo}</div></li>`;
+  return `<li${id}><div class="when"><time datetime="${n.date}">${when}</time>${n.logo ? `<img src="${esc(n.logo)}" alt="" loading="lazy">` : ""}</div><div><span class="kind">${esc(n.kind)}</span><p>${text}</p>${photo}</div></li>`;
 };
 const years = [...new Set(news.map(year))];
 const newsHome = `<ul class="news">\n${news.slice(0, 4).map((n) => newsItem(n, true)).join("\n")}\n</ul>\n`;
@@ -51,6 +51,8 @@ const newsAll = years.map((y) =>
 ).join("\n") + "\n";
 
 // Publications
+const side = (e: any) =>
+  `<div class="venue">${e.logo ? `<img src="${esc(e.logo)}" alt="" loading="lazy">` : ""}<span>${e.year}</span></div>`;
 const pubs = read("data/publications.yml");
 const people = (s: string) => esc(s).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
 const doi = (p: any) => "https://doi.org/" + p.doi;
@@ -63,10 +65,11 @@ const links = (list: (string | false | undefined)[]) => {
 const papers = pubs.papers.map((p: any) => {
   need(p, ["id", "year", "title", "authors", "journal", "doi"], "data/publications.yml");
   return `<article class="paper" id="${esc(p.id)}">
+${side(p)}
 <h3>${esc(p.title)}</h3>
 ${p.korean ? `<p class="korean" lang="ko">${esc(p.korean)}</p>` : ""}
 <p>${people(p.authors)}${p.role ? ` (${esc(p.role.toLowerCase())})` : ""}</p>
-<p><i>${esc(p.journal)}</i>, ${esc(p.pages ?? "")} (${p.year})</p>
+<p><i>${esc(p.journal)}</i>${p.pages ? ", " + esc(p.pages) : ""}</p>
 ${p.summary ? `<p class="finding">${esc(p.summary)}</p>` : ""}
 ${links([
     `<a href="${doi(p)}">DOI ↗</a>`,
@@ -82,9 +85,10 @@ const talks = pubs.talks.map((t: any) => {
   const thumb = t.poster && t.image
     ? `<a class="thumb" href="${esc(t.poster)}" tabindex="-1" aria-hidden="true"><img src="${esc(t.image)}" alt="" width="640" height="905" loading="lazy"></a>\n` : "";
   return `<article class="paper${thumb ? " with-thumb" : ""}" id="${esc(t.id)}">
+${side(t)}
 ${thumb}<h3>${esc(t.title)}</h3>
 <p>${people(t.authors)}${t.role ? `. ${esc(t.role)}` : ""}</p>
-<p>${esc(t.event)} (${t.year})</p>
+<p>${esc(t.event)}</p>
 ${t.summary ? `<p class="finding">${esc(t.summary)}</p>` : ""}
 ${links([
     t.poster && `<a href="${esc(t.poster)}">Poster PDF${t.size ? ` (${esc(t.size)})` : ""}</a>`,

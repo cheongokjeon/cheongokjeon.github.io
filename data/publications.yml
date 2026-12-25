@@ -21,6 +21,7 @@ papers:
     authors: Dajeong Choi, Hyeon-Ho Myeong & **Cheongok Jeon**
     role: Corresponding author
     journal: Ecological Indicators
+    logo: assets/logos/ecological-indicators.webp
     pages: 185, 114745
     doi: 10.1016/j.ecolind.2026.114745
     summary: Repeated climate exposure wears down a forest’s resilience. A single extreme event rarely tells the whole story.
@@ -33,6 +34,7 @@ papers:
     korean: "출현 자료의 공간 편향과 생태적 지위 절단이 생물 종 분포 모형에 미치는 영향: 가상 종 분포 및 기후 변화 시뮬레이션을 기반으로"
     authors: "**Cheongok Jeon**, Dajeong Choi & Hwahwan Kim"
     journal: The Geographical Journal of Korea
+    logo: assets/logos/kaopg.webp
     pages: 59(4), 431–444
     doi: 10.22905/kaopqj.2025.59.4.11
     kci: ART003292452
@@ -56,6 +58,7 @@ papers:
     korean: 지리 참조 소셜 미디어 데이터를 활용한 생물종 분포 분석 연구
     authors: Seungcheol Baek, **Cheongok Jeon** & Hwahwan Kim
     journal: The Geographical Journal of Korea
+    logo: assets/logos/kaopg.webp
     pages: 54(1), 25–36
     doi: 10.22905/kaopqj.2020.54.1.25
     kci: ART002573616
@@ -64,6 +67,7 @@ talks:
   - id: hallasan
     year: 2026
     event: British Ecological Society annual meeting, Birmingham
+    logo: assets/logos/bes.webp
     title: "Dying at the optimum: Topography redistributes the impact of compound climatic extremes on a sky-island conifer"
     authors: "**Cheongok Jeon**, Jong-gap Kim, Hyeon-Ho Myeong & Dajeong Choi"
     role: Poster, presented by Cheongok Jeon
@@ -76,6 +80,7 @@ talks:
   - id: bes
     year: 2026
     event: British Ecological Society annual meeting, Birmingham
+    logo: assets/logos/bes.webp
     title: Spatial pooling reveals the generality and limits of forest-type prediction
     authors: Dajeong Choi, **Cheongok Jeon** & Junbeom Bahk
     role: Poster, presented by Cheongok Jeon
@@ -105,6 +110,7 @@ talks:
   - id: eafes
     year: 2023
     event: 10th EAFES International Congress
+    logo: assets/logos/eafes-2023.webp
     title: "Unveiling the impact of population density in SDM: Response curve and variable importance could deliver misleading inference"
     authors: "**Cheongok Jeon** & Daehyun Kim"
     role: Presented by Cheongok Jeon
@@ -115,6 +121,7 @@ talks:
   - id: cormorants
     year: 2023
     event: 10th EAFES International Congress
+    logo: assets/logos/eafes-2023.webp
     title: "Feasibility of Interpretable Machine Learning-based Species Distribution Models: A case of Cormorants in South Korean Rivers"
     authors: "**Cheongok Jeon** & Junbeom Bahk"
     role: Presented by Junbeom Bahk
@@ -125,6 +132,7 @@ talks:
   - id: rivers
     year: 2022
     event: Royal Geographical Society, online session
+    logo: assets/logos/rgs.webp
     title: Using virtual species simulation for habitat conservation in urban rivers
     authors: Junbeom Bahk & **Cheongok Jeon**
     role: Presented by Junbeom Bahk
