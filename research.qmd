@@ -1,0 +1,50 @@
+---
+title: Research
+description: How Cheongok Jeon works from data collection through ecological theory and modelling to applied conservation research.
+keywords: 한라산, 종분포모형, 개체수, 구상나무, 아고산, 산불, 탄소, 위성영상
+slug: research.html
+---
+
+```{=html}
+<section class="intro">
+<h1>From field data to conservation decisions</h1>
+<p>I work on the whole path: collecting the data, developing the theory and models that explain them, and applying the results to conservation.</p>
+</section>
+
+<section class="block case" id="hallasan">
+<figure><img src="assets/hallasan-decline.webp" alt="Relief view of Hallasan. Cells where decline began cluster just below the summit, inside the green area of Korean fir forest." width="1440" height="1051"><figcaption>Korean fir on Hallasan (green) and where its canopy began to decline: 2005–11 (orange), 2012 (red), 2013–19 (blue)</figcaption></figure>
+<div>
+<h2>One mountain, start to finish</h2>
+<p>Why is Korean fir (<i>Abies koreana</i>) dying on Hallasan, the volcano it is best suited to?</p>
+<ol class="path-steps">
+<li><h3>Collecting data</h3><p>Landsat images from 2000 to 2023, a 2021 census of dead firs, and hourly wind from mountain weather stations.</p></li>
+<li><h3>Theory and analysis</h3><p>Climatic niche models for 32 fir species, and 378 statistical models of where decline began.</p></li>
+<li><h3>Applied research</h3><p>The fir died most where its climate is best. A refuge should be judged by the extremes it faces, not by average suitability alone.</p></li>
+</ol>
+<p class="links"><a href="publications.html#hallasan">Read the poster</a></p>
+</div></section>
+
+<section class="block stage" id="data">
+<div class="lead"><span class="n">1</span><h2>Collecting data</h2><p>I combine field surveys, camera traps, GPS tracking and weather stations with satellite, radar, LiDAR and drone data, so that patterns can be followed across space and time.</p></div>
+<div>
+<article class="proj" id="labels"><img src="assets/protected-areas.webp" alt="Map of protected areas across China, Korea and Japan" width="693" height="424"><div><h3>Forest types across 87 protected areas</h3><p class="status">Poster, 2026</p><p>Whose labels can map a forest that has none? The same 512 labels did better spread over many places than taken from one, and errors rose once the nearest label was more than 900 km away.</p><p class="links"><a href="publications.html#bes">Poster</a></p></div></article>
+<article class="proj" id="carbon"><div><h3>Forest carbon in Mongolia and Korea</h3><p class="status">Journal of National Park Research, 2024</p><p>With colleagues in both countries, we compared the carbon held by forests in Khan Khentii and Seoraksan, using land cover maps and biomass estimates.</p><p class="links"><a href="publications.html#carbon">Paper</a></p></div></article>
+<article class="proj" id="social"><div><h3>Wildlife in geotagged photos</h3><p class="status">The Geographical Journal of Korea, 2020</p><p>We tested geotagged social media posts as a source of records for mapping animal species.</p><p class="links"><a href="publications.html#sns">Paper</a></p></div></article>
+</div></section>
+
+<section class="block stage" id="theory">
+<div class="lead"><span class="n">2</span><h2>Theory and analysis</h2><p>I develop models of distribution, abundance and coexistence. Simulated species, whose true distribution is known, show where a model can be trusted and where it only looks right.</p></div>
+<div>
+<article class="proj" id="abundance"><img src="assets/tit.webp" alt="Varied tit on a branch" width="1200" height="887"><div><h3>How many birds are really there?</h3><p class="status">PhD project, in progress</p><p>A count depends on how many birds are present and on how likely an observer is to detect each one. I am developing a framework that brings surveys from different places and years into species abundance models.</p><p class="links"><a href="counting-birds.html">Interactive: ten birds counted</a></p></div></article>
+<article class="proj" id="transfer"><img src="assets/gap.webp" alt="Map of the Korean Peninsula with no survey records in the north" width="1200" height="900"><div><h3>Models that stop at a border</h3><p class="status">The Geographical Journal of Korea, 2025</p><p>We created 100 virtual species, withheld their North Korean records, and measured what the models lost. Predictive performance fell by about 5% to over 20% on average, most of all in the north and in high mountains.</p><p class="links"><a href="publications.html#bias">Paper</a><a href="niche-truncation.html">Interactive: the missing north</a></p></div></article>
+<article class="proj" id="density"><div><h3>Good predictions, wrong explanations</h3><p class="status">Talks, 2023 and 2024</p><p>When habitat suitability depends on a species’ own density, most algorithms misjudged which variables mattered. Mismatched scales and variable types can mislead them too.</p><p class="links"><a href="publications.html#eafes">Population density talk</a><a href="publications.html#ibs">Mismatched variables talk</a></p></div></article>
+</div></section>
+
+<section class="block stage" id="applied">
+<div class="lead"><span class="n">3</span><h2>Applied research</h2><p>I use these data and models to support conservation policy and decisions, in forests, on burned land and along rivers.</p></div>
+<div>
+<article class="proj" id="forests"><img src="assets/fir.webp" alt="Cones of Abies koreana" width="1200" height="915"><div><h3>Forests that decline slowly</h3><p class="status">Ecological Indicators, 2026</p><p>The dieback of Korea’s subalpine forests is often blamed on a single extreme event. We argue that it is a cumulative process, in which repeated climate exposure gradually weakens the forest.</p><p class="links"><a href="publications.html#decline">Paper</a><a href="atlas.html">Interactive: Jirisan’s ridges</a></p></div></article>
+<article class="proj" id="fire"><div><h3>The carbon cost of a megafire</h3><p class="status">Journal of Climate Change Research, 2026</p><p>The 2025 Uiseong fire cost 3.85–5.66 million tonnes of stored carbon, 21–30% of what the forest held before. We combined satellite maps of burn severity with a carbon model.</p><p class="links"><a href="publications.html#fire">Paper</a></p></div></article>
+<article class="proj" id="dams"><div><h3>Habitats after dams are opened</h3><p class="status">Funded project, 2022</p><p>As lead researcher, I predicted how habitat suitability would change along four river systems, working with experts on mammals, reptiles, birds, vegetation and landforms.</p></div></article>
+</div></section>
+```

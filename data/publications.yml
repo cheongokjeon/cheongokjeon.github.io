@@ -1,0 +1,152 @@
+# Papers and presentations. Newest first. Surround your own name with ** in authors.
+# selected: true puts a paper on the home page, using "short" as its title there.
+
+papers:
+  - id: fire
+    year: 2026
+    title: Estimation of carbon storage loss and its economic value caused by a megafire
+    short: How much carbon a megafire releases
+    authors: Dajeong Choi, Hwahwan Kim & **Cheongok Jeon**
+    role: Corresponding author
+    journal: Journal of Climate Change Research
+    logo: assets/logos/climate-change-research.webp
+    pages: 17(4), 669–687
+    doi: 10.15531/ksccr.2026.17.4.669
+    summary: The 2025 Uiseong megafire cost 3.85–5.66 million tonnes of stored carbon, 21–30% of what the forest held before.
+    selected: true
+
+  - id: decline
+    year: 2026
+    title: "Not an event but a process: challenging common misconceptions in subalpine forest decline"
+    short: Subalpine forest decline is a process, not an event
+    authors: Dajeong Choi, Hyeon-Ho Myeong & **Cheongok Jeon**
+    role: Corresponding author
+    journal: Ecological Indicators
+    logo: assets/logos/ecological-indicators.webp
+    pages: 185, 114745
+    doi: 10.1016/j.ecolind.2026.114745
+    summary: Repeated climate exposure wears down a forest’s resilience. A single extreme event rarely tells the whole story.
+    selected: true
+
+  - id: bias
+    year: 2025
+    title: "Effects of Spatial Bias and Niche Truncation on Species Distribution Models: A Study Using Virtual Species and Climate Change Simulation"
+    short: What missing northern records do to species models
+    korean: "출현 자료의 공간 편향과 생태적 지위 절단이 생물 종 분포 모형에 미치는 영향: 가상 종 분포 및 기후 변화 시뮬레이션을 기반으로"
+    authors: "**Cheongok Jeon**, Dajeong Choi & Hwahwan Kim"
+    journal: The Geographical Journal of Korea
+    logo: assets/logos/kaopg.webp
+    pages: 59(4), 431–444
+    doi: 10.22905/kaopqj.2025.59.4.11
+    kci: ART003292452
+    summary: Leaving out North Korea lowered predictive performance most in the north itself and in high mountains.
+    demo: niche-truncation.html
+    selected: true
+
+  - id: carbon
+    year: 2024
+    title: "Comparative Analysis of Forests Carbon Storage in Protected Areas by Using Land Cover Classification and Aboveground Biomass Estimation: A Case Study of the Khan Khentii Strictly Protected Area in Mongolia and Seoraksan National Park in Korea"
+    korean: "토지피복 분류와 지상부 바이오매스 추정량을 이용한 보호지역 산림 탄소저장량 분석⋅비교 연구: 몽골 항헹티특별보호지역과 한국 설악산국립공원 대상으로"
+    authors: "**Cheongok Jeon**, Byambasuren Khashmargad, Mandakh Tamir, Hyun-ho Myung, Bo-hyun Kim & Hong-chul Park"
+    journal: Journal of National Park Research
+    logo: assets/logos/national-park-research.webp
+    pages: 15(2), 154–162
+    doi: 10.54406/jnpr.2024.15.2.154
+    kci: ART003138880
+
+  - id: sns
+    year: 2020
+    title: Animal Species Distribution Analysis Using Geo-tagged SNS Data
+    korean: 지리 참조 소셜 미디어 데이터를 활용한 생물종 분포 분석 연구
+    authors: Seungcheol Baek, **Cheongok Jeon** & Hwahwan Kim
+    journal: The Geographical Journal of Korea
+    logo: assets/logos/kaopg.webp
+    pages: 54(1), 25–36
+    doi: 10.22905/kaopqj.2020.54.1.25
+    kci: ART002573616
+
+talks:
+  - id: hallasan
+    year: 2026
+    event: British Ecological Society annual meeting, Birmingham
+    logo: assets/logos/bes.webp
+    title: "Dying at the optimum: Topography redistributes the impact of compound climatic extremes on a sky-island conifer"
+    authors: "**Cheongok Jeon**, Jong-gap Kim, Hyeon-Ho Myeong & Dajeong Choi"
+    role: Poster, presented by Cheongok Jeon
+    summary: Korean fir died most where its climate is best. The core of its climatic niche holds 68% of the forest but 89% of the cells that began declining by 2012.
+    poster: static/posters/BES2026_Jeon_Hallasan.pdf
+    image: assets/poster-hallasan.webp
+    size: 4.7 MB
+    keywords: Hallasan, Jeju, Korean fir, Abies koreana, dieback, 한라산, 제주, 구상나무, 고사
+
+  - id: bes
+    year: 2026
+    event: British Ecological Society annual meeting, Birmingham
+    logo: assets/logos/bes.webp
+    title: Spatial pooling reveals the generality and limits of forest-type prediction
+    authors: Dajeong Choi, **Cheongok Jeon** & Junbeom Bahk
+    role: Poster, presented by Cheongok Jeon
+    summary: Across 87 protected areas in East Asia, the same 512 labels map a new forest better when they come from many places instead of one.
+    poster: static/posters/BES2026_Choi_forest-types.pdf
+    image: assets/poster-forest-types.webp
+    size: 13 MB
+    keywords: Classification of Vegetation Types in East Asian Protected Areas, Satellite Embedding, model transfer, AlphaEarth, Seoraksan, 설악산, 산림 유형, 위성 임베딩
+
+  - id: recovery
+    year: 2024
+    event: Korea Society of Environmental Restoration Technology
+    logo: assets/logos/koserrt.webp
+    title: Effect of landform and weather events on Forest recovery after wildfire
+    authors: "**Cheongok Jeon**, Hyun-ho Myung & Hong-chul Park"
+    role: Presented by Cheongok Jeon
+    summary: Small landforms such as valleys and ridges, and extreme drought with early snowmelt, limit how a forest recovers.
+    keywords: 산불, 산림 회복
+
+  - id: ibs
+    year: 2024
+    event: 11th Biennial Conference of the International Biogeography Society
+    logo: assets/logos/ibs.webp
+    title: Mismatched environmental variables in SDM causes miss-specified inference
+    authors: "**Cheongok Jeon** & Junbeom Bahk"
+    role: Presented by Cheongok Jeon
+    summary: Experiments on how mismatched scales and variable types change a model’s scores and what it seems to say.
+
+  - id: eafes
+    year: 2023
+    event: 10th EAFES International Congress
+    logo: assets/logos/eafes-2023.webp
+    title: "Unveiling the impact of population density in SDM: Response curve and variable importance could deliver misleading inference"
+    authors: "**Cheongok Jeon** & Daehyun Kim"
+    role: Presented by Cheongok Jeon
+    summary: Current methods struggle to recover a species’ true response when it depends on population density.
+    slides: static/slides/C5_EAFES_Jeon_Kim.html
+    size: 7.6 MB
+
+  - id: cormorants
+    year: 2023
+    event: 10th EAFES International Congress
+    logo: assets/logos/eafes-2023.webp
+    title: "Feasibility of Interpretable Machine Learning-based Species Distribution Models: A case of Cormorants in South Korean Rivers"
+    authors: "**Cheongok Jeon** & Junbeom Bahk"
+    role: Presented by Junbeom Bahk
+    summary: The models picked up the landscapes cormorants prefer. We returned to this work at the International Biogeography Society in 2024.
+    slides: static/slides/C5_EAFES_Jeon_Bahk.html
+    size: 13.8 MB
+
+  - id: rivers
+    year: 2022
+    event: Royal Geographical Society, online session
+    logo: assets/logos/rgs.webp
+    title: Using virtual species simulation for habitat conservation in urban rivers
+    authors: Junbeom Bahk & **Cheongok Jeon**
+    role: Presented by Junbeom Bahk
+    summary: Virtual species can stand in for endangered ones when modelling how a species responds to its habitat.
+
+  - id: structure
+    year: 2022
+    event: 77th annual meeting of the Korean Association of Biological Sciences
+    logo: assets/logos/kabs.webp
+    title: Effects of presence data based spatial structure variable on prediction and interpretation of Species Distribution Model
+    authors: "**Cheongok Jeon** & Daehyun Kim"
+    role: Presented by Cheongok Jeon
+    summary: Accounting for the spatial structure of presence data may not improve a model’s performance or transferability.

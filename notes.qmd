@@ -1,0 +1,17 @@
+---
+title: Notes
+description: Interactive notes on species models, survey data and Korean mountains.
+slug: notes.html
+---
+
+```{=html}
+<section class="intro">
+<h1>Notes you can play with</h1>
+<p>Short explanations of ideas from my research. Each one runs in your browser, so you can change the numbers and see what happens.</p>
+</section>
+<section class="cards">
+<a href="niche-truncation.html"><div class="photo"><img alt="Map of the Korean Peninsula with no survey records in the north" src="assets/gap.webp"></div><h3>The missing north</h3><p>Fit a species model without any records from North Korea and see where it goes wrong.</p></a>
+<a href="counting-birds.html"><div class="photo"><img alt="Varied tit perched on a branch" src="assets/tit.webp"></div><h3>Ten birds counted. How many were there?</h3><p>Two very different populations can give the same average count.</p></a>
+<a href="atlas.html"><div class="photo"><img alt="Shaded relief of the Jirisan massif" src="assets/terrain.webp"></div><h3>Jirisan, ridge by ridge</h3><p>Raise the elevation threshold and watch a mountain range break into islands.</p></a>
+</section>
+```

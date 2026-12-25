@@ -1,0 +1,72 @@
+# News: papers, talks and small milestones. Newest first.
+#
+# To add one, copy a block to the top and change it:
+#
+# - date: 2027-01            # YYYY or YYYY-MM
+#   kind: Milestone          # any short word: Paper, Talk, Fieldwork, Milestone...
+#   text: Passed my first-year review.
+#   link: https://...        # optional
+#   logo: assets/logos/bes.webp   # optional emblem, shown under the date
+#   photo: assets/news/viva.jpg   # optional, shown on the News page
+#   alt: What the photo shows     # describe the photo if you add one
+#
+# The four newest appear on the home page. All of them appear on the News page and in the RSS feed.
+
+- date: 2026-12
+  kind: Poster
+  text: "Presented two posters at the British Ecological Society annual meeting in Birmingham: Korean fir dieback on Hallasan, and mapping East Asian forests from satellite embeddings."
+  link: publications.html#hallasan
+  logo: assets/logos/bes.webp
+
+- date: 2026-10
+  kind: Talk
+  text: Shared my PhD plan on abundance modelling at the Araújo Lab retreat in northern Extremadura.
+  link: https://www.maraujolab.eu/2026/10/25/2026-araujo-lab-retreat/
+
+- date: 2026-08
+  kind: Paper
+  text: Our estimate of the carbon lost in the 2025 Uiseong megafire is out in the Journal of Climate Change Research.
+  link: publications.html#fire
+  logo: assets/logos/climate-change-research.webp
+
+- date: 2026-04
+  kind: Paper
+  text: “Not an event but a process”, on subalpine forest decline, is out in Ecological Indicators.
+  link: publications.html#decline
+  logo: assets/logos/ecological-indicators.webp
+
+- date: 2026
+  kind: Milestone
+  text: Joined MNCN–CSIC in Madrid as a predoctoral researcher.
+  link: about.html
+  logo: assets/logos/mncn.webp
+
+- date: 2025
+  kind: Paper
+  text: Our virtual species study of missing North Korean records is out in the Geographical Journal of Korea.
+  link: publications.html#bias
+  logo: assets/logos/kaopg.webp
+
+- date: 2024
+  kind: Talk
+  text: Presented work on mismatched environmental variables at the International Biogeography Society.
+  link: publications.html#ibs
+  logo: assets/logos/ibs.webp
+
+- date: 2024
+  kind: Talk
+  text: Presented work on how landform and weather shape forest recovery after wildfire.
+  link: publications.html#recovery
+  logo: assets/logos/koserrt.webp
+
+- date: 2024
+  kind: Paper
+  text: Compared forest carbon in Mongolia’s Khan Khentii and Korea’s Seoraksan with colleagues from both countries.
+  link: publications.html#carbon
+  logo: assets/logos/national-park-research.webp
+
+- date: 2023
+  kind: Talk
+  text: Two talks from our team on species distribution models at the EAFES congress.
+  link: publications.html#eafes
+  logo: assets/logos/eafes-2023.webp
