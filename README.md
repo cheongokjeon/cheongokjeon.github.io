@@ -23,7 +23,7 @@ GitHub 웹이나 앱에서 [`data/news.yml`](data/news.yml)을 열고, 맨 위�
 | 논문, 발표 | `data/publications.yml` (`selected: true`면 첫 화면에 표시) |
 | 첫 화면 소개와 연구 카드 | `index.qmd` |
 | 연구 설명 | `research.qmd` |
-| 첫 화면의 로고 줄, 연구 세 단계 | `index.qmd`의 `venues`, `steps` 부분 |
+| 첫 화면의 로고 줄, 대표 연구 | `index.qmd`의 `venues`, `feature` 부분 |
 | 연구 프로젝트 | `research.qmd`에서 `data`, `theory`, `applied` 중 맞는 단계에 `proj` 블록 추가 |
 | 학회·저널 로고 | `assets/logos/`에 올리고 논문·발표·소식 항목에 `logo:` 추가 |
 | 포스터 PDF | `static/posters/`에 올리고 `data/publications.yml`에 `poster:`와 `image:`(미리보기 그림) 추가 |

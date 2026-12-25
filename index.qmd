@@ -24,20 +24,27 @@ slug: ""
 </section>
 
 <section class="block">
-<div class="row"><h2>From field data to conservation decisions</h2><a href="research.html">See the projects</a></div>
-<p class="sub">I work on the whole path, from the first record to the decision it informs.</p>
-<ol class="steps">
-<li><a href="research.html#data"><img src="assets/tit.webp" alt="Varied tit perched on a branch" width="1200" height="887"><h3>Collecting data</h3></a><p>Field surveys, camera traps, weather stations, satellites and drones, brought together across space and time.</p></li>
-<li><a href="research.html#theory"><img src="assets/curves.webp" alt="Curves from twenty simulated models departing from the true response of a species" width="1280" height="740"><h3>Theory and analysis</h3></a><p>Models of where species live, how many there are and when they can coexist, tested on simulated species.</p></li>
-<li><a href="research.html#applied"><img src="assets/fir.webp" alt="Two Korean fir cones among green needles" width="1200" height="915"><h3>Applied research</h3></a><p>Evidence for decisions about dying forests, burned land and habitats after dams are opened.</p></li>
-</ol>
+<div class="row"><h2>Research</h2><a href="research.html">More about each project</a></div>
+<div class="feature">
+<a class="lead" href="research.html#abundance"><img alt="Varied tit perched on a branch" src="assets/tit.webp" width="1200" height="887"><h3>How many birds are really there?</h3><p>A count mixes the animals present with the ones we happened to notice. In my PhD I am developing abundance models that bring together surveys from different places and years.</p></a>
+<div class="side">
+<a href="research.html#transfer"><img alt="Map of the Korean Peninsula with no survey records in the north" src="assets/gap.webp" width="1200" height="900"><div><h3>Models that stop at a border</h3><p>In a test with 100 virtual species, losing North Korean records cut predictive performance by about 5% to over 20% on average.</p></div></a>
+<a href="research.html#forests"><img alt="Two Korean fir cones among green needles" src="assets/fir.webp" width="1200" height="915"><div><h3>Forests that decline slowly</h3><p>Korea’s subalpine forests are losing resilience through repeated climate exposure, not one extreme event.</p></div></a>
+</div>
+</div>
 </section>
 
-<section class="block split">
-<div><h2>News</h2><p class="links"><a href="news.html">All news</a><a href="publications.html">All papers and talks</a></p></div>
+<section class="block duo">
+<div><h2>News</h2>
 <!-- data:news-home -->
+<a class="textlink" href="news.html">All news</a></div>
+<div><h2>Selected papers</h2>
+<!-- data:selected -->
+<a class="textlink" href="publications.html">All papers and talks</a>
+<h2 class="more">Notes you can play with</h2>
+<a class="entry" href="niche-truncation.html"><b>The missing north</b><span>Build a species, hide half its records, and fit a model</span></a>
+<a class="entry" href="counting-birds.html"><b>Ten birds counted. How many were there?</b><span>Why a count is not an abundance</span></a></div>
 </section>
-
 <script src="assets/korea-grid.js" defer></script>
 <script src="assets/truncation.js" defer></script>
 ```

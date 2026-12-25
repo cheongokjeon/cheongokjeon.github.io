@@ -40,7 +40,7 @@ const newsItem = (n: any, showYear: boolean) => {
   const photo = n.photo && !showYear
     ? `<img src="${esc(n.photo)}" alt="${esc(n.alt ?? "")}" loading="lazy">` : "";
   const id = showYear ? "" : ` id="n-${newsId(n)}"`;
-  return `<li${id}><div class="when"><time datetime="${n.date}">${when}</time>${n.logo && !showYear ? `<img src="${esc(n.logo)}" alt="" loading="lazy">` : ""}</div><div><span class="kind">${esc(n.kind)}</span><p>${text}</p>${photo}</div></li>`;
+  return `<li${id}><div class="when"><time datetime="${n.date}">${when}</time>${n.logo ? `<img src="${esc(n.logo)}" alt="" loading="lazy">` : ""}</div><div><span class="kind">${esc(n.kind)}</span><p>${text}</p>${photo}</div></li>`;
 };
 const years = [...new Set(news.map(year))];
 const newsHome = `<ul class="news">\n${news.slice(0, 4).map((n) => newsItem(n, true)).join("\n")}\n</ul>\n`;
